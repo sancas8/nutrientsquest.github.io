@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Nutrient Quest</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">🥦</div>
+      <div>
+        <div class="title">Nutrient Quest</div>
+        <div class="subtitle">Learn food groups by playing!</div>
+      </div>
+    </div>
+
+    <div class="stats" role="status" aria-live="polite">
+      <div class="pill">⭐ <span id="stars">0</span></div>
+      <div class="pill">🔥 <span id="streak">0</span></div>
+      <div class="pill">🏆 <span id="level">1</span></div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="modePicker" aria-label="Choose a game mode">
+      <button class="modeBtn active" id="btnMatch" type="button">🧩 Match</button>
+      <button class="modeBtn" id="btnQuiz" type="button">❓ Quiz</button>
+      <button class="modeBtn" id="btnCards" type="button">📚 Cards</button>
+    </section>
+
+    <section class="card" id="gameCard">
+      <!-- Dynamic content goes here -->
+    </section>
+
+    <section class="card small" id="helpCard">
+      <h3>How to play</h3>
+      <ul>
+        <li><b>Match:</b> Tap a nutrient, then tap the correct “What it does” or “Foods” card.</li>
+        <li><b>Quiz:</b> Pick the best answer. Get a streak for correct answers!</li>
+        <li><b>Cards:</b> Flip cards to learn. Then try again in Match or Quiz.</li>
+      </ul>
+      <div class="row">
+        <button id="btnReset" class="secondary" type="button">Reset stars & streak</button>
+        <button id="btnSound" class="secondary" type="button" aria-pressed="true">🔊 Sound: On</button>
+      </div>
+      <p class="tiny">Tip: Add this page to your home screen on Android for full-screen play.</p>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="alert" aria-live="assertive"></div>
+
+  <script src="game.js"></script>
+</body>
+</html>
